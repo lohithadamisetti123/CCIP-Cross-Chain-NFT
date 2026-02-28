@@ -1,0 +1,16 @@
+[
+  {
+    "transferId": "e841bd2d-f821-4b5f-9857-5a3366308975",
+    "tokenId": "1",
+    "sourceChain": "avalanche-fuji",
+    "destinationChain": "arbitrum-sepolia",
+    "sender": "unknown",
+    "receiver": "0x1111111111111111111111111111111111111111",
+    "ccipMessageId": null,
+    "sourceTxHash": null,
+    "destinationTxHash": null,
+    "status": "initiated",
+    "metadata": {},
+    "timestamp": "2026-02-28T10:40:45.777Z"
+  }
+]

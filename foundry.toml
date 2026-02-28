@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["node_modules"]
+
+# Map npm packages to forge imports
+remappings = [
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "@openzeppelin/contracts@5.0.2/=node_modules/@openzeppelin/contracts/",
+    "@chainlink/contracts-ccip/=node_modules/@chainlink/contracts-ccip/",
+    "forge-std/=lib/forge-std/src/"
+]
